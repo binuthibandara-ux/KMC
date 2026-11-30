@@ -1,0 +1,80 @@
+﻿/* PAGE */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #F7F7F7;
+}
+
+/* FORM CONTAINER */
+form {
+    width: 420px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+h2 {
+    text-align: center;
+    color: #8B5E3C; /* brown */
+    margin-bottom: 20px;
+}
+
+/* MESSAGE */
+#lblMsg {
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+}
+
+td {
+    padding: 10px 5px;
+}
+
+    /* LABEL COLUMN */
+    td:first-child {
+        font-size: 14px;
+        color: #333;
+        font-weight: 500;
+    }
+
+/* INPUT FIELDS (ASP TextBox renders as input) */
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+    /* INPUT FOCUS */
+    input[type="text"]:focus {
+        border-color: #E91E63; /* pink */
+        outline: none;
+    }
+
+/* BUTTON */
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #E91E63; /* main pink */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+    /* BUTTON HOVER */
+    input[type="submit"]:hover {
+        background: #c2185b;
+    }

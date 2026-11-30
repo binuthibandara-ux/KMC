@@ -1,0 +1,78 @@
+﻿/* Page background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #e8f5e9, #ffffff);
+}
+
+/* Main container */
+.register-container {
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+    /* Title */
+    .register-container h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #2e7d32; /* dark green */
+    }
+
+    /* Labels */
+    .register-container label,
+    asp\:Label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        color: #333;
+    }
+
+/* Input fields */
+.input-box {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+    /* Input focus effect */
+    .input-box:focus {
+        border-color: #4CAF50;
+        outline: none;
+        box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+    }
+
+/* Register button */
+.btn-register {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50; /* main green */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    /* Hover effect */
+    .btn-register:hover {
+        background: #388e3c;
+    }
+
+/* Message label */
+#lblMsg {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}

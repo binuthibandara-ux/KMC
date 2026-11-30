@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Business/Business.csproj" Id="b9d84915-c5cc-4c3c-98ec-f46611e4fc7b" />
+  <Project Path="DataAccess/DataAccess.csproj" Id="2a94dd33-1c30-4006-a10b-76caf1d08215" />
+  <Project Path="kmc/kmc.csproj" Id="38d0ae0d-993d-4fa1-bc48-69e1ba063ef3" />
+</Solution>

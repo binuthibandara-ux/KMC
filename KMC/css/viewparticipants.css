@@ -1,0 +1,64 @@
+﻿/* Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center container */
+form {
+    width: 80%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Title (optional if you add one) */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* GridView Styling */
+.gridView {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+    /* Header */
+    .gridView th {
+        background-color: #007bff;
+        color: white;
+        padding: 10px;
+        text-align: left;
+    }
+
+    /* Rows */
+    .gridView td {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    /* Alternate row color */
+    .gridView tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    /* Hover effect */
+    .gridView tr:hover {
+        background-color: #eef3ff;
+    }
+
+/* Label message */
+#lblMsg {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: red;
+}

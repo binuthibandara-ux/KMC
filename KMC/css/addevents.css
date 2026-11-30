@@ -1,0 +1,25 @@
+﻿.container {
+    max-width: 700px;
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h3 {
+    color: #333;
+}
+
+.btn-custom {
+    background-color: #007bff;
+    color: white;
+}
+
+label {
+    font-weight: bold;
+}
+
+#lblMsg {
+    display: block;
+    margin-bottom: 10px;
+}

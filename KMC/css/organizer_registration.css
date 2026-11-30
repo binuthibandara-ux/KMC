@@ -1,0 +1,133 @@
+﻿/* BODY */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #F7F7F7, #e8dcd3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* FORM CARD */
+.register-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-box {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 15px;
+    width: 420px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* TITLE */
+h2 {
+    text-align: center;
+    color: #8B5E3C;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        color: #555;
+        margin-bottom: 5px;
+    }
+
+/* INPUT */
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s;
+}
+
+    .input:focus {
+        border-color: #E91E63;
+        box-shadow: 0px 0px 6px rgba(233,30,99,0.3);
+        outline: none;
+    }
+
+/* PASSWORD BOX */
+.password-box {
+    position: relative;
+}
+
+    .password-box .input {
+        padding-right: 40px;
+    }
+
+.eye-icon {
+    position: absolute;
+    right: 12px;
+    top: 38px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #777;
+}
+
+    .eye-icon:hover {
+        color: #E91E63;
+    }
+
+/* BUTTON */
+.btn-register {
+    width: 100%;
+    margin-top: 15px;
+    background: linear-gradient(45deg, #E91E63, #c2185b);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+    .btn-register:hover {
+        transform: translateY(-2px);
+        box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+/* MESSAGE */
+.message {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #2E8B57;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

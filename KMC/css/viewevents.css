@@ -1,0 +1,117 @@
+﻿/* Page Styling */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f9f9f9, #eef2f7);
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Message Label */
+#lblMsg {
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+    color: red;
+    font-weight: 500;
+}
+
+/* GridView Container */
+.gridView {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    /* Header */
+    .gridView th {
+        background: linear-gradient(135deg, #E91E63, #C2185B);
+        color: white;
+        padding: 14px;
+        text-align: left;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    /* Table Cells */
+    .gridView td {
+        padding: 12px 14px;
+        font-size: 14px;
+        color: #444;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Alternating Rows */
+    .gridView tr:nth-child(even) {
+        background-color: #fafafa;
+    }
+
+    /* Hover Effect */
+    .gridView tr:hover {
+        background-color: #f1f7ff;
+        transition: 0.2s ease;
+    }
+
+    /* Rounded Corners Fix */
+    .gridView tr:first-child th:first-child {
+        border-top-left-radius: 10px;
+    }
+
+    .gridView tr:first-child th:last-child {
+        border-top-right-radius: 10px;
+    }
+
+/* Scroll for smaller screens */
+@media screen and (max-width: 900px) {
+    .gridView {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Mobile Responsive Layout */
+@media screen and (max-width: 600px) {
+
+    .gridView, .gridView thead, .gridView tbody, .gridView th, .gridView td, .gridView tr {
+        display: block;
+    }
+
+        .gridView thead {
+            display: none;
+        }
+
+        .gridView tr {
+            margin-bottom: 15px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.05);
+        }
+
+        .gridView td {
+            text-align: right;
+            padding-left: 50%;
+            position: relative;
+        }
+
+            .gridView td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 15px;
+                font-weight: bold;
+                color: #333;
+                text-align: left;
+            }
+}

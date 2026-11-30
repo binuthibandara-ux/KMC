@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# NuGet packages
+packages/
+
+# Private configuration
+KMC/Web.config
+
+# Uploaded files and private data
+Uploads/*
+KMC/Uploads/*
+KMC/App_Data/*
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Sensitive configuration files
+KMC/Web.Debug.config
+KMC/Web.Release.config
+
+# Uploaded user files
+Uploads/*
+KMC/Uploads/*
